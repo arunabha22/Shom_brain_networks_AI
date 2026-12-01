@@ -301,3 +301,5 @@ Cover letter:
   limited work permit for temporary stay); the card expiry date is Sep 2029. It lets him visit other Schengen countries
   (up to 90 days in 180) but NOT work there; jobs outside Denmark need a local work permit (e.g. EU Blue Card / Czech
   Employee Card). Never store his ID or permit numbers in files.
+- Raphael / Exoskeleton Index (his order, 2026-12-01): do NOT mention Raphael or Exoskeleton Index in outreach
+  messages to companies (e.g. Agade). Raphael's list (exoIQ, Agade, AUXSYS, Ottobock/SUITX, HMT France) is only for us.
