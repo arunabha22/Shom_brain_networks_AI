@@ -68,7 +68,7 @@ def cv_two():
             P("<b>Manufacturing:</b> CNC-machined aluminium parts, 3D printing (Ultimaker Cura, Bambu Lab), sheet "
               "metal, silicone casting, lathe, welding", size=8.5, after=2),
             P("<b>Testing and data:</b> Qualisys motion capture and EMG, MATLAB/Simulink (data analysis, ANOVA), "
-              "Python (learning), LabVIEW, load cells, torque sensors, FSRs, Arduino (C/C++, basic)", size=8.5, after=2),
+              "Python (basic), LabVIEW, load cells, torque sensors, FSRs, Arduino (C/C++, basic)", size=8.5, after=2),
             P("<b>Art and design:</b> hand sketching, painting, Adobe Illustrator, Photoshop, Procreate", size=8.5,
               after=0)] + \
         sec("Achievements") + [P("Best Paper Award, IFToMM ISRM 2026<br/>Best Major Project Award, 2019<br/>"
@@ -174,7 +174,7 @@ PARAS = [
     "study and wrote my own MATLAB code to analyse it. In a second study, Qualisys cameras tracked the arm motion of "
     "6 participants using my 5-bar planar parallel robot, and I analysed the data in MATLAB, including the statistics "
     "(ANOVA), to quantify human arm impedance. I can run Qualisys data collection on my own, and if the work needs "
-    "new software, I will learn it. I am already getting familiar with Python.",
+    "new software, I will learn it. I also know basic Python.",
     "Your HBTS project caught my eye because it asks a question I like: what makes something feel real in the hand? "
     "In my Master's I cast silicone pneumatic muscles for a soft exosuit, so I know how tricky soft materials are to "
     "make and to measure. Helping surgeons train on a heart that behaves like the real one feels like work that "

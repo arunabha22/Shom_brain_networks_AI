@@ -365,6 +365,6 @@ Cover letter:
   setup used to test his exoskeleton with human participants (photos: 3D printed + aluminium bench with torque sensor).
   The 5-bar robot setup itself is still an existing lab setup. He can run Qualisys data collection on his own and will
   learn new software when needed.
-- Python (his words, 2026-12-02): he is getting familiar with Python now. Write only "Python (learning)" or "getting
-  familiar with Python"; never claim proficiency. Headline (his order, Simurghy): keep CV headlines general, e.g.
+- Python (his correction, 2026-12-02): he KNOWS Python at a basic level and is revising it. Write "Python (basic)" or
+  "basic Python"; never claim more. Headline (his order, Simurghy): keep CV headlines general, e.g.
   "Mechatronics Engineer"; do NOT use "Biomechanical and Mechatronics Engineer".
