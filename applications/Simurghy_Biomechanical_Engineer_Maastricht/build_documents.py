@@ -32,9 +32,9 @@ PHD = ["Designed a hybrid shoulder exoskeleton in SolidWorks: a spring mechanism
        "Designed the mechanical test setups for the variable stiffness mechanism and the exoskeleton, and a bench test "
        "setup for testing the exoskeleton with participants; measured stiffness and torque and matched my model to the data.",
        "Collected EMG with the Qualisys data acquisition system in a 12-participant exoskeleton study, implemented an "
-       "Arduino trigger to sync the device with the recording, and wrote MATLAB code to analyse the EMG.",
+       "Arduino trigger to sync the device with the recording, and wrote MATLAB code to analyse the EMG, including ANOVA.",
        "Designed and modelled a novel 5-bar planar parallel robot with VSM; estimated its stiffness with less than 10% "
-       "error and quantified human arm impedance (6 participants, Qualisys motion capture, my MATLAB analysis and ANOVA).",
+       "error and quantified human arm impedance (6 participants, Qualisys motion capture, my own MATLAB analysis).",
        "Made the drawings and BOM, 3D printed the first parts and worked with an external manufacturer on the CNC-machined "
        "aluminium parts; integrated the motor, encoder, FSRs, load cell and torque sensors."]
 MTECH = ("Fabricated silicone pneumatic muscles in a team of 4. Designed the "
@@ -171,9 +171,9 @@ PARAS = [
     "SolidWorks, 3D printed parts of them, and measured stiffness and torque with load cells and torque sensors. I "
     "also designed a bench test setup for testing the exoskeleton with human participants.",
     "On the data side, I collected EMG with the Qualisys data acquisition system in a 12-participant exoskeleton "
-    "study and wrote my own MATLAB code to analyse it. In a second study, Qualisys cameras tracked the arm motion of "
-    "6 participants using my 5-bar planar parallel robot, and I analysed the data in MATLAB, including the statistics "
-    "(ANOVA), to quantify human arm impedance. I can run Qualisys data collection on my own, and if the work needs "
+    "study and wrote my own MATLAB code to analyse it, including the statistics (ANOVA). In a second study, Qualisys cameras tracked the arm motion of "
+    "6 participants using my 5-bar planar parallel robot, and I analysed the data in MATLAB "
+    "to quantify human arm impedance. I can run Qualisys data collection on my own, and if the work needs "
     "new software, I will learn it. I also know basic Python.",
     "Your HBTS project caught my eye because it asks a question I like: what makes something feel real in the hand? "
     "In my Master's I cast silicone pneumatic muscles for a soft exosuit, so I know how tricky soft materials are to "

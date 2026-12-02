@@ -360,8 +360,8 @@ Cover letter:
 - HMT France (his order, 2026-12-02): NO "French (willing to learn)" line on the HMT CV Languages section.
 - DATA ANALYSIS + TEST SETUPS (his correction, 2026-12-02, Simurghy; REPLACES older "collection only" and "did not
   design test setups" lines): he WROTE MATLAB code to analyse the EMG data (12-participant exoskeleton study). He did
-  the 5-bar robot data analysis in MATLAB HIMSELF (arm impedance quantification, 6 participants) and learnt/used ANOVA
-  for the statistics. He DESIGNED the mechanical test setup for the VSM and for the exoskeleton, and the bench test
+  the 5-bar robot data analysis in MATLAB HIMSELF (arm impedance quantification, 6 participants), WITHOUT ANOVA.
+  ANOVA was used for the 12-participant EXOSKELETON test (his correction, 2026-12-02); never tie ANOVA to the 5-bar study. He DESIGNED the mechanical test setup for the VSM and for the exoskeleton, and the bench test
   setup used to test his exoskeleton with human participants (photos: 3D printed + aluminium bench with torque sensor).
   The 5-bar robot setup itself is still an existing lab setup. He can run Qualisys data collection on his own and will
   learn new software when needed.
