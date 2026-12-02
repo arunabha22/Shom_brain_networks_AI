@@ -18,7 +18,7 @@ ACC, ACC2, PANEL, BLACK, W, H, M, GAP, HEAD_H, LW, RW, PAD = (t.ACC, t.ACC2, t.P
 # His answers 2026-12-02: focus on Qualisys data collection, MATLAB analysis (EMG, 5-bar impedance + ANOVA), test
 # setup design and SolidWorks; say he can run Qualisys data collection and will learn new software. 1 page default.
 # Contact: Maciej Karwacki (Project Manager). Gmail draft ONLY after he says "ok all looks good".
-HEADLINE = "Biomechanical and Mechatronics Engineer"
+HEADLINE = "Mechatronics Engineer"
 PROFILE = ("Engineer who designs test setups, runs tests with people and turns the data into design decisions. I "
            "build rigs with SolidWorks and 3D printing, record with Qualisys and analyse the results in MATLAB. I want "
            "my testing to make medical training safer.")
@@ -68,7 +68,7 @@ def cv_two():
             P("<b>Manufacturing:</b> CNC-machined aluminium parts, 3D printing (Ultimaker Cura, Bambu Lab), sheet "
               "metal, silicone casting, lathe, welding", size=8.5, after=2),
             P("<b>Testing and data:</b> Qualisys motion capture and EMG, MATLAB/Simulink (data analysis, ANOVA), "
-              "LabVIEW, load cells, torque sensors, FSRs, Arduino (C/C++, basic)", size=8.5, after=2),
+              "Python (learning), LabVIEW, load cells, torque sensors, FSRs, Arduino (C/C++, basic)", size=8.5, after=2),
             P("<b>Art and design:</b> hand sketching, painting, Adobe Illustrator, Photoshop, Procreate", size=8.5,
               after=0)] + \
         sec("Achievements") + [P("Best Paper Award, IFToMM ISRM 2026<br/>Best Major Project Award, 2019<br/>"
@@ -174,7 +174,7 @@ PARAS = [
     "study and wrote my own MATLAB code to analyse it. In a second study, Qualisys cameras tracked the arm motion of "
     "6 participants using my 5-bar planar parallel robot, and I analysed the data in MATLAB, including the statistics "
     "(ANOVA), to quantify human arm impedance. I can run Qualisys data collection on my own, and if the work needs "
-    "new software, I will learn it.",
+    "new software, I will learn it. I am already getting familiar with Python.",
     "Your HBTS project caught my eye because it asks a question I like: what makes something feel real in the hand? "
     "In my Master's I cast silicone pneumatic muscles for a soft exosuit, so I know how tricky soft materials are to "
     "make and to measure. Helping surgeons train on a heart that behaves like the real one feels like work that "
