@@ -357,3 +357,4 @@ Cover letter:
   Employee Card). Never store his ID or permit numbers in files.
 - Raphael / Exoskeleton Index (his order, 2026-12-01): do NOT mention Raphael or Exoskeleton Index in outreach
   messages to companies (e.g. Agade). Raphael's list (exoIQ, Agade, AUXSYS, Ottobock/SUITX, HMT France) is only for us.
+- HMT France (his order, 2026-12-02): NO "French (willing to learn)" line on the HMT CV Languages section.

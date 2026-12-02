@@ -16,7 +16,7 @@ ACC, ACC2, PANEL, BLACK, W, H, M, GAP, HEAD_H, LW, RW, PAD = (t.ACC, t.ACC2, t.P
 
 # HMT France - spontaneous application to recrutement@hmt-france.com (his "Yes", 2026-12-02). HMT makes passive
 # exoskeletons (WEX shoulder) and runs an ergonomics consulting firm; no recruitment department, the production
-# manager reads applications. 1 page, French (willing to learn) on the CV Languages line, willing to move to France.
+# manager reads applications. 1 page, NO French line on the CV (his order 2026-12-02), willing to move to France.
 HEADLINE = "Mechatronics Engineer, Exoskeletons"
 PROFILE = ("Mechatronics engineer who designs shoulder exoskeletons from the first sketch to a tested device: SolidWorks "
            "models and drawings, BOMs, 3D printed prototypes, manufactured parts and tests with real people. I care "
@@ -72,7 +72,7 @@ def cv_two():
               after=0)] + \
         sec("Achievements") + [P("Best Paper Award, IFToMM ISRM 2026<br/>Best Major Project Award, 2019<br/>"
                                  "TATA Technologies Prayatna grant<br/>GATE qualified", size=8.5, after=0)] + \
-        sec("Languages") + [P("English (C1, IELTS 7.0), Bengali (native), Hindi, French (willing to learn)", size=8.5, after=0)] + \
+        sec("Languages") + [P("English (C1, IELTS 7.0), Bengali (native), Hindi", size=8.5, after=0)] + \
         sec("References") + [
             P("<b>Prof. Shaoping Bai</b><br/>Aalborg University, sbh@mp.aau.dk", size=8.2, after=2),
             P("<b>Assoc. Prof. Lars Rosgaard Jensen</b><br/>Head of Section and Head of Labs, AAU", size=8.2,
