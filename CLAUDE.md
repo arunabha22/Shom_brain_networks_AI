@@ -90,7 +90,7 @@
   exoskeleton. Never write "FEA"; no Abaqus/Ansys/HyperWorks claims.
 - He DID integrate the motor, encoder and force sensors on the exoskeleton. He DID teach university courses and
   supervise Bachelor's students (2023-2025), but do NOT put teaching in CVs anymore (his order, 2026-11-18).
-- Biomechanics study: Arunabha did the data collection (12 participants), not the analysis. He recorded EMG with the
+- Biomechanics study (UPDATED 2026-12-02, see DATA ANALYSIS + TEST SETUPS): Arunabha did the data collection (12 participants) AND wrote MATLAB code to analyse the EMG. He recorded EMG with the
   Qualisys data acquisition system.
 - EMG vs position (his correction, 2026-11): the EMG data (12 participants) came from the EXOSKELETON study. The 5-bar
   robot study (6 participants) recorded arm POSITION/motion data with Qualisys, NOT EMG. Always keep them separate.
@@ -299,7 +299,7 @@ Cover letter:
 - DANFOSS (his words, 2026-11-23): Danfoss rejected ALL his applications (Mechanical Engineer PMI, Mechatronics Engineer,
   Production Engineer Actuator Silkeborg, Test Engineer; Development Engineer Graasten status to confirm). Do not suggest
   more Danfoss roles for about 6 months unless he has a referral/contact inside or the match is clearly strong.
-- Test setups (his answer, 2026-11-23): he did NOT design or build the physical test setups/rigs for the exoskeleton
+- Test setups (his answer, 2026-11-23; PARTLY REPLACED 2026-12-02, he DID design the VSM/exoskeleton test setups, see DATA ANALYSIS + TEST SETUPS): he did NOT design or build the physical test setups/rigs for the exoskeleton
   stiffness tests or the 5-bar robot; he used existing lab setups. Write "tested on a physical test setup", never
   "built test rigs". No Onshape. Wiring/soldering: basic only, no harnesses.
 - Sensors and test setup (his words, 2026-11-24, MANUS application): on his current shoulder exoskeleton he used FSRs,
@@ -358,3 +358,10 @@ Cover letter:
 - Raphael / Exoskeleton Index (his order, 2026-12-01): do NOT mention Raphael or Exoskeleton Index in outreach
   messages to companies (e.g. Agade). Raphael's list (exoIQ, Agade, AUXSYS, Ottobock/SUITX, HMT France) is only for us.
 - HMT France (his order, 2026-12-02): NO "French (willing to learn)" line on the HMT CV Languages section.
+- DATA ANALYSIS + TEST SETUPS (his correction, 2026-12-02, Simurghy; REPLACES older "collection only" and "did not
+  design test setups" lines): he WROTE MATLAB code to analyse the EMG data (12-participant exoskeleton study). He did
+  the 5-bar robot data analysis in MATLAB HIMSELF (arm impedance quantification, 6 participants) and learnt/used ANOVA
+  for the statistics. He DESIGNED the mechanical test setup for the VSM and for the exoskeleton, and the bench test
+  setup used to test his exoskeleton with human participants (photos: 3D printed + aluminium bench with torque sensor).
+  The 5-bar robot setup itself is still an existing lab setup. He can run Qualisys data collection on his own and will
+  learn new software when needed.
