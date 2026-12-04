@@ -16,7 +16,7 @@ END = "Thank you for your time. I look forward to hearing from you."
 
 LETTERS = {
     "AM General Mechanical Design RD Cover Letter.pdf": dict(
-        title=("Mechanical engineer with 6 years of experience designing mechanisms and taking them from sketch to "
+        title=("Mechanical engineer with 4 years of research experience designing mechanisms and taking them from sketch to "
                "tested prototype"),
         job="Mechanical Design / R&amp;D Engineer",
         paras=[
@@ -39,7 +39,7 @@ LETTERS = {
             "ideas to your team.",
             CLOSE_PHD, END]),
     "AM General Mechatronics Cover Letter.pdf": dict(
-        title=("Mechatronics engineer with 6 years of experience building pneumatic and motor-driven systems that "
+        title=("Mechatronics engineer with 4 years of research experience building pneumatic and motor-driven systems that "
                "move with the human body"),
         job="Mechatronics Engineer",
         paras=[
@@ -50,7 +50,7 @@ LETTERS = {
             "sensors. I also implemented an Arduino-based trigger to sync the device with Qualisys recordings during "
             "tests with people. It uses over 25% less motor energy and won the Best Paper Award at ISRM 2026.",
             "In my Master's at CSIR-CMERI I worked in a team of 4 on a soft exosuit driven by silicone pneumatic "
-            "muscles. I designed the outer PID loop, with integral anti-windup and error nonlinearisation, of a neural "
+            "muscles, and I helped fabricate the muscles. I designed the outer PID loop, with integral anti-windup and error nonlinearisation, of a neural "
             "network-based gain-scheduled controller in MATLAB/Simulink and implemented it in LabVIEW to drive the "
             "muscle, with 0.3 to 0.78% tracking error (IEEE CONECCT 2022).",
             "What keeps me in mechatronics is seeing a system move for the first time and then making it better after "

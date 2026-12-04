@@ -148,8 +148,8 @@ CV:
 - Whole CV should make them want to invite him to an interview.
 Cover letter:
 - No contact block at the top. Top: his name big; under it a job-specific title line, smaller, in blue
-  (e.g. "Mechatronics engineer with 6 years of experience building pneumatic and motor-driven systems that move
-  with the human body"; change it for every job; "6 years" = research since 2019, approved).
+  (e.g. "Mechatronics engineer with 4 years of experience building pneumatic and motor-driven systems that move
+  with the human body"; change it for every job; "4 years" of research experience (his correction 2026-12-04; NEVER "6 years")).
 - Then bold, slightly bigger: "Application for <job title>". Then "Dear <named person>," or "Dear Hiring Team,".
 - Paragraph 1: who he is and why he feels qualified ("I feel qualified to ... because I did ...").
 - Paragraph 2: what motivated him to apply (it is about building a connection, not only about him); fine arts +
@@ -322,3 +322,4 @@ Cover letter:
 - Corrections (his words, 2026-12-04): write "Siddaganga Institute of Technology (affiliated with VTU)" or
   "Siddaganga Institute of Technology (VTU)". Master's muscles: he HELPED fabricate the silicone pneumatic muscles
   (write "helped fabricate", never "fabricated" alone).
+- Research experience (his correction, 2026-12-04): say "4 years of research experience", never "6 years".
