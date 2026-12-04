@@ -17,23 +17,23 @@ ACC, ACC2, PANEL, BLACK, W, H, M, GAP, HEAD_H, LW, RW, PAD = (t.ACC, t.ACC2, t.P
 # GENERAL CV, 1 page (NEW_CV_1page.pdf), rebuilt 2026-11-25 with the latest facts and rules. Job title shown as
 # "PhD Fellow, R&D Engineering" (official AAU title PhD Fellow; R&D only as work descriptor). Headline from his
 # portfolio. No company name, no Danish/German/Dutch line (general). Confirm with him what happened after 28 Feb 2026.
-HEADLINE = "Mechanical and Robotics R&amp;D Engineer"
-PROFILE = ("Mechanical and mechatronics engineer who designs, builds and tests robotic mechanisms, actuators and "
-           "exoskeletons: from hand sketches and SolidWorks CAD to 3D printed prototypes, motor and sensor integration "
-           "and tests with real people. I want to build robots and devices that work well with people.")
+HEADLINE = "Mechatronics Engineer"
+PROFILE = ("Mechatronics engineer who designs, builds and tests robotic mechanisms, actuators and exoskeletons: from "
+           "hand sketches and SolidWorks CAD to 3D printed prototypes, test setups, sensor integration and tests with "
+           "real people. I want to build robots and devices that work well with people.")
 COMP = ["Mechanism and actuator design: springs, worm gears, motors, variable stiffness",
         "3D CAD, drawings and BOMs in SolidWorks (CSWA); 3D printed and CNC-machined parts",
         "Motor and sensor integration: ESCON drivers, encoders, FSRs, load cells, torque sensors",
-        "Design optimisation and testing: genetic algorithm, models matched to test data",
-        "Testing with people: EMG and motion capture (Qualisys)"]
+        "Test setup design and testing with people: Qualisys motion capture and EMG",
+        "Data analysis in MATLAB, including statistical analysis; design optimisation (GA)"]
 PHD = ["Designed a hybrid shoulder exoskeleton in SolidWorks: a spring mechanism pretensioned by a worm gear, "
        "working in parallel with a 6 Nm motor. It uses over 25% less motor energy (Best Paper Award, IFToMM ISRM 2026).",
-       "Made the 3D models, assemblies, detailed drawings and BOM, 3D printed the first parts, and worked with an "
-       "external manufacturer who CNC machined and assembled the final aluminium parts.",
-       "Optimised the mechanism with a genetic algorithm and designed an adjustable arm cuff that slides and locks "
-       "to fit different arm sizes.",
-       "Integrated the motor, encoder, FSRs, load cell and torque sensors; tested the stiffness on a physical test "
-       "setup, matched my model to the test data and improved the design.",
+       "Made the 3D models, drawings and BOM, 3D printed the first parts and worked with an external manufacturer "
+       "who CNC machined the aluminium parts; optimised the mechanism with a genetic algorithm.",
+       "Designed the mechanical test setups for the spring mechanism and the exoskeleton, and a bench test setup for "
+       "tests with participants; integrated the motor, encoder, FSRs, load cell and torque sensors.",
+       "Collected Qualisys motion capture and EMG data in studies with participants and analysed it in MATLAB, "
+       "including statistical analysis.",
        "Designed and modelled a novel 5-bar planar parallel robot with variable stiffness mechanisms (VSM); estimated "
        "its stiffness with less than 10% error and quantified human arm impedance."]
 MTECH = ("Fabricated silicone pneumatic muscles in a team of 4. Designed the "
@@ -67,7 +67,7 @@ def cv_two():
             P("<b>Manufacturing:</b> CNC-machined aluminium parts, 3D printing (Ultimaker Cura, Bambu Lab), sheet "
               "metal, silicone casting, lathe, welding", size=8.5, after=2),
             P("<b>Mechatronics:</b> motors, encoders, FSRs, load cells, torque sensors, Arduino (C/C++, basic), "
-              "MATLAB/Simulink, LabVIEW", size=8.5, after=2),
+              "MATLAB/Simulink, LabVIEW, Python (basic)", size=8.5, after=2),
             P("<b>Art and design:</b> hand sketching, painting, Adobe Illustrator, Photoshop, Procreate", size=8.5,
               after=0)] + \
         sec("Achievements") + [P("Best Paper Award, IFToMM ISRM 2026<br/>Best Major Project Award, 2019<br/>"

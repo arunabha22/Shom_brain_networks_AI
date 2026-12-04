@@ -368,3 +368,5 @@ Cover letter:
 - Python (his correction, 2026-12-02): he KNOWS Python at a basic level and is revising it. Write "Python (basic)" or
   "basic Python"; never claim more. Headline (his order, Simurghy): keep CV headlines general, e.g.
   "Mechatronics Engineer"; do NOT use "Biomechanical and Mechatronics Engineer".
+- General CV (his order, 2026-12-02/04): NEW_CV_1page headline "Mechatronics Engineer". In general CVs do NOT write
+  "ANOVA"; write only "statistical analysis" (keep it short). Include Qualisys motion capture + EMG data collection.
