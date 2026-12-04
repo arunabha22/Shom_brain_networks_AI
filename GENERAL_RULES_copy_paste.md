@@ -316,3 +316,6 @@ Cover letter:
   "Mechatronics Engineer"; do NOT use "Biomechanical and Mechatronics Engineer".
 - General CV (his order, 2026-12-02/04): NEW_CV_1page headline "Mechatronics Engineer". In general CVs do NOT write
   "ANOVA"; write only "statistical analysis" (keep it short). Include Qualisys motion capture + EMG data collection.
+- Contract status (his words, 2026-12-04): his researcher (PhD Fellow) contract at Aalborg has ENDED (Feb 2026); he is
+  still enrolled and finishing his PhD thesis. When asked, say: "my contract as a researcher has ended and I am
+  finishing my thesis". His earlier education (BTech, MTech) was in India.
