@@ -36,7 +36,7 @@ PHD = ["Designed a hybrid shoulder exoskeleton in SolidWorks: a spring mechanism
        "including statistical analysis.",
        "Designed and modelled a novel 5-bar planar parallel robot with variable stiffness mechanisms (VSM); estimated "
        "its stiffness with less than 10% error and quantified human arm impedance."]
-MTECH = ("Fabricated silicone pneumatic muscles in a team of 4. Designed the "
+MTECH = ("Helped fabricate silicone pneumatic muscles in a team of 4. Designed the "
          "outer PID loop, with integral anti-windup and error nonlinearisation, of a neural network-based "
          "gain-scheduled controller in MATLAB/Simulink and implemented it in LabVIEW to drive the pneumatic muscle "
          "(0.3 - 0.78% error, IEEE CONECCT 2022).")
@@ -57,7 +57,7 @@ def cv_two():
     left = sec("Education", first=True) + \
         item("PhD, Mechatronics and Robotics", "Aalborg University | 2023 - present<br/>Thesis expected March") + \
         item("MTech, Mechatronics", "AcSIR - CSIR-CMERI, India<br/>2020 - 2022") + \
-        item("BTech, Mechanical Engineering", "Siddaganga Institute of Technology, India<br/>2015 - 2019") + \
+        item("BTech, Mechanical Engineering", "Siddaganga Institute of Technology (VTU), India<br/>2015 - 2019") + \
         item("Senior Diploma in Fine Arts (Painting)", "Bangiya Sangeet Parishad<br/>2008, First Division with "
              "Distinction", 0) + \
         sec("Study Abroad") + item("National University of Singapore", "Sep - Nov 2025 (during my PhD)", 0) + \
@@ -84,7 +84,7 @@ def cv_two():
         sec("Experience") + role("PhD Fellow, R&amp;D Engineering", "Aalborg University, Denmark", "2023 - 2026") + \
         [bl(x) for x in PHD] + \
         role("MTech Researcher, Soft Exosuit", "CSIR-CMERI, India", "2020 - 2022") + [bl(MTECH)] + \
-        role("Bachelor's Projects", "Siddaganga Institute of Technology, India", "2017 - 2019") + [bl(BTECH)] + \
+        role("Bachelor's Projects", "Siddaganga Institute of Technology (VTU), India", "2017 - 2019") + [bl(BTECH)] + \
         sec("Publications") + [bl("Hybrid actuated shoulder exoskeleton, IFToMM ISRM 2026 (Best Paper); neural "
                                   "network-based control of a pneumatic muscle, IEEE CONECCT 2022.")]
     doc = BaseDocTemplate(path, pagesize=A4, leftMargin=M, rightMargin=M, topMargin=M, bottomMargin=M,

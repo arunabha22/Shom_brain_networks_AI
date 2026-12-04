@@ -373,3 +373,6 @@ Cover letter:
 - Contract status (his words, 2026-12-04): his researcher (PhD Fellow) contract at Aalborg has ENDED (Feb 2026); he is
   still enrolled and finishing his PhD thesis. When asked, say: "my contract as a researcher has ended and I am
   finishing my thesis". His earlier education (BTech, MTech) was in India.
+- Corrections (his words, 2026-12-04): write "Siddaganga Institute of Technology (affiliated with VTU)" or
+  "Siddaganga Institute of Technology (VTU)". Master's muscles: he HELPED fabricate the silicone pneumatic muscles
+  (write "helped fabricate", never "fabricated" alone).
