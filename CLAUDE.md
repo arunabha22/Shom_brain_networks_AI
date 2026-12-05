@@ -393,4 +393,4 @@ Cover letter:
      pneumatic artificial muscles for assistive robotic applications, Industrial Robot journal 2023, co-author (3rd),
      2 citations. 4) Synthesis and Evaluation of Biocompatibility of Cu-Al-Mn Shape Memory Alloy, Materials Science
      Forum 969, 2019, 1st author, 2 citations. 5) A Hybrid Actuated Shoulder Exoskeleton for Energy-Efficient Upper Arm
-     Support, IFToMM ISRM 2026, pp. 424-433, 1st author. Total shown: about 14 citations (more may be under "show more").
+     Support, IFToMM ISRM 2026, pp. 424-433, 1st author. Total: about 14 citations. HIS WORDS (2026-12-05): THESE 5 ARE THE ONLY PAPERS WRITTEN BY HIM; there are no others. Still add none of them anywhere unless he says so.
