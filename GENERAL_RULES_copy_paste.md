@@ -323,3 +323,6 @@ Cover letter:
   "Siddaganga Institute of Technology (VTU)". Master's muscles: he HELPED fabricate the silicone pneumatic muscles
   (write "helped fabricate", never "fabricated" alone).
 - Research experience (his correction, 2026-12-04): say "4 years of research experience", never "6 years".
+- Lab instruments (his words, 2026-12-05): he has used a multimeter and an oscilloscope for testing in his lab, but
+  only at a basic level. Write "multimeter and oscilloscope (basic)". Relocation (his words, 2026-12-05): he will move
+  anywhere for a job (e.g. Zurich).
