@@ -384,3 +384,13 @@ Cover letter:
   to submit it. Use this wording in letters: "my thesis writing is finished and I am only waiting for a submission
   date". (Replaces "finishing my thesis" in new letters.) Idea he offers: he can help bring exoskeleton technology into
   a company's manufacturing in future (e.g. to support workers in assembly), offered as help, not as a built product.
+- GOOGLE SCHOLAR (his info, 2026-12-05; FOR REFERENCE ONLY): profile https://scholar.google.com/citations?user=l5Be-YgAAAAJ
+  (Aalborg University, verified mp.aau.dk). DO NOT ADD ANY PAPERS TO ANY CV, LETTER, WEBSITE OR MESSAGE UNLESS HE SAYS SO
+  (his order). Documents keep listing only IEEE CONECCT 2022 and ISRM 2026. Listed works and citations as seen:
+  1) Neural network-based gain scheduled position control of a pneumatic artificial muscle, IEEE CONECCT 2022, 1st
+     author, 6 citations. 2) Design and Fabrication of Rehabilitation-based Exoskeleton for Paralytic Arm, ICOSEC 2020,
+     co-author (Bachelor's project), 4 citations. 3) Hybridized neural network inspired behavioural modelling of
+     pneumatic artificial muscles for assistive robotic applications, Industrial Robot journal 2023, co-author (3rd),
+     2 citations. 4) Synthesis and Evaluation of Biocompatibility of Cu-Al-Mn Shape Memory Alloy, Materials Science
+     Forum 969, 2019, 1st author, 2 citations. 5) A Hybrid Actuated Shoulder Exoskeleton for Energy-Efficient Upper Arm
+     Support, IFToMM ISRM 2026, pp. 424-433, 1st author. Total shown: about 14 citations (more may be under "show more").
