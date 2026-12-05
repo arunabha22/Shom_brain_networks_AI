@@ -170,15 +170,22 @@ PARAS = [
     "external manufacturer who CNC machined and assembled the aluminium parts. I integrated the motor, encoder and "
     "force and torque sensors, checked the electronics with a multimeter and oscilloscope, and designed the test "
     "setups. When a part or a test failed, I found the cause, fixed it and tested again.",
+    "The hands-on side started early. In my Bachelor's in India I designed and built an upper-limb exoskeleton and "
+    "exo glove with servo motors and Arduino control, doing the CAD, wiring, assembly and testing myself, and it won "
+    "the Best Major Project Award. In my Master's I worked in a team of 4 on a soft exosuit, where I helped fabricate "
+    "the silicone pneumatic muscles, collected the test data and designed the outer PID loop, with integral anti-windup and error "
+    "nonlinearisation, of the controller.",
     "What drew me to ANYbotics is that your robots already work in real industrial plants, and now the job is to "
-    "build them reliably, again and again. I like that kind of hands-on work, where small problems on the shop floor "
-    "decide the quality. I am keen to learn your production methods, from first pass yield to engineering changes. I "
-    "also hold a Senior Diploma in Fine Arts (Painting) and do graphic design in Illustrator, Photoshop and Procreate, "
-    "which helps me make clear work instructions and visuals for a team.",
+    "build them reliably, again and again. I can bring a calm, structured way of troubleshooting, clear test "
+    "procedures, and experience working with an external manufacturer. I am keen to learn your production methods, "
+    "from first pass yield to engineering changes. In the future, if it helps, I could also help bring exoskeleton "
+    "technology into your own production, to support people doing repetitive or overhead work. I also hold a Senior "
+    "Diploma in Fine Arts (Painting) and do graphic design in Illustrator, Photoshop and Procreate, which helps me make "
+    "clear work instructions and visuals.",
     "I would be excited to bring my hardware and testing experience, my habit of finding the root cause, and new "
     "ideas to your production and maintenance team.",
-    "My contract as a researcher has ended and I am finishing my thesis, so I am available to start an industrial "
-    "role. I am happy to relocate to Zurich.",
+    "My thesis writing is finished and I am only waiting for a submission date, so I am available to start an "
+    "industrial role. I am happy to relocate to Zurich.",
     "Thank you for your time. I look forward to hearing from you.",
 ]
 

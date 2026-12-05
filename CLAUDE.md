@@ -380,3 +380,7 @@ Cover letter:
 - Lab instruments (his words, 2026-12-05): he has used a multimeter and an oscilloscope for testing in his lab, but
   only at a basic level. Write "multimeter and oscilloscope (basic)". Relocation (his words, 2026-12-05): he will move
   anywhere for a job (e.g. Zurich).
+- Thesis status (his words, 2026-12-05): his PhD thesis WRITING IS FINISHED; he is only waiting for/looking for a date
+  to submit it. Use this wording in letters: "my thesis writing is finished and I am only waiting for a submission
+  date". (Replaces "finishing my thesis" in new letters.) Idea he offers: he can help bring exoskeleton technology into
+  a company's manufacturing in future (e.g. to support workers in assembly), offered as help, not as a built product.
