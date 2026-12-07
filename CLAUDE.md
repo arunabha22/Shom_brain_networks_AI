@@ -396,3 +396,6 @@ Cover letter:
      Support, IFToMM ISRM 2026, pp. 424-433, 1st author. Total: about 14 citations. HIS WORDS (2026-12-05): THESE 5 ARE THE ONLY PAPERS WRITTEN BY HIM; there are no others. Still add none of them anywhere unless he says so.
 - Upcoming papers (his words, 2026-12-05): he will publish journal papers soon. Until he says they are published AND
   tells me to add them, keep them out of all documents (rule: never mention papers under review).
+- Reviewing others' work (his words, 2026-12-07): he GUIDED an MTech research assistant on how to implement the
+  controller (which controller/when not yet given; keep it general). Use this for "review of colleague's output"
+  questions. Do not claim he reviewed colleagues' test data unless he confirms.
