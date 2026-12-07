@@ -399,3 +399,5 @@ Cover letter:
 - Reviewing others' work (his words, 2026-12-07): he GUIDED an MTech research assistant on how to implement the
   controller (which controller/when not yet given; keep it general). Use this for "review of colleague's output"
   questions. Do not claim he reviewed colleagues' test data unless he confirms.
+- Letters in chat (his order, 2026-12-07): ALWAYS type the full cover letter text in the chat as well (he copies it),
+  not only as a PDF.
