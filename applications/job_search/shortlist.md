@@ -138,4 +138,6 @@ Application count (2026-12-05): at least 112 since 27 Sep 2026 (106 by 26 Nov + 
 
 Application count (2026-12-08): at least 117 since 27 Sep 2026 (112 by 5 Dec + 5 today). About 121 if hTRIUS, HMT France, Simurghy and Hilti were also sent.
 | 2026-12-08 | - | Uptec – 3 applications (he told me 2026-12-08; roles not named; incl. R&D Mechatronics type roles) | Eindhoven area, NL | - | - | APPLIED 2026-12-08 | - | - | Highly Skilled Migrant permit |
-| 2026-12-08 | 35 | DTU Bioengineering – Automation Specialist (IBIS lab robotics, liquid handling, Python), 3 years | Kgs. Lyngby, DK | contact meili@dtu.dk (Meilee Ling); apply via DTU portal, one PDF | Deadline 27 Dec 2026, start 1 Feb 2027 | CV + letter ready 2026-12-08 (applications/DTU_Automation_Specialist_IBIS); still needs 1-page project description + diplomas | Robotic hardware troubleshooting; test setups; instrument sync + MATLAB data | No liquid-handling robots; Python basic; no microbiology | Denmark – no new permit needed |
+| 2026-12-08 | 35 | DTU Bioengineering – Automation Specialist (IBIS lab robotics, liquid handling, Python), 3 years | Kgs. Lyngby, DK | contact meili@dtu.dk (Meilee Ling); apply via DTU portal, one PDF | Deadline 27 Dec 2026, start 1 Feb 2027 | APPLIED 2026-12-08 (applications/DTU_Automation_Specialist_IBIS) | Robotic hardware troubleshooting; test setups; instrument sync + MATLAB data | No liquid-handling robots; Python basic; no microbiology | Denmark – no new permit needed |
+
+Application count (2026-12-08, later): at least 118 (117 + DTU Automation Specialist).
