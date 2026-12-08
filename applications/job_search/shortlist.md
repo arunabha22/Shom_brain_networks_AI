@@ -137,3 +137,4 @@ Application count (2026-12-05): at least 112 since 27 Sep 2026 (106 by 26 Nov + 
 | 2026-12-08 | - | 5 applications today (he told me; may include CurifyLabs, AIR Sligo, Iono) | - | - | - | APPLIED (he told me 2026-12-08) | - | - | - |
 
 Application count (2026-12-08): at least 117 since 27 Sep 2026 (112 by 5 Dec + 5 today). About 121 if hTRIUS, HMT France, Simurghy and Hilti were also sent.
+| 2026-12-08 | - | Uptec – application (he told me 2026-12-08; R&D Mechatronics Engineer, Eindhoven area, listed 2026-10-18, role to confirm) | Eindhoven area, NL | - | - | APPLIED 2026-12-08 | - | - | Highly Skilled Migrant permit |
