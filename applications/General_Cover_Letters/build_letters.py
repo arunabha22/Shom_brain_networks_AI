@@ -69,7 +69,7 @@ def build(fname, d):
             P(d["title"], size=11.5, bold=True, color=ACC2, after=4, lead=1.25),
             HRFlowable(width="100%", thickness=1.1, color=ACC2, spaceBefore=2, spaceAfter=12),
             P("<b>Application for %s</b>" % d["job"], size=11.5, color=BLACK, after=8),
-            P("Dear Hiring Team,", size=10.5, color=BLACK, after=7)]
+            P(d.get("dear", "Dear Hiring Team,"), size=10.5, color=BLACK, after=7)]
     body = [P(x, size=10.2, color=BLACK, after=7, lead=1.34) for x in d["paras"]] + [
         Spacer(0, 4), P("Best regards,", size=10.2, color=BLACK, after=2),
         P("<b>%s</b>" % NAME, size=10.5, color=BLACK, after=2),
