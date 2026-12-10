@@ -1,0 +1,91 @@
+% Arunabha Majumder - CV for Magna / Cosma AMR Engineer (Controls & Automation), Telford (1 page, two columns, photo)
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=1.1cm,top=1.0cm,bottom=0.9cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[scaled=0.92]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{xcolor,graphicx,tikz,enumitem,eso-pic,microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Arunabha Majumder CV},pdfauthor={Arunabha Majumder},pdfcreator={Arunabha Majumder},pdfproducer={Arunabha Majumder}}
+\definecolor{acc}{HTML}{1F4E79}\definecolor{acc2}{HTML}{2E75B6}\definecolor{panel}{HTML}{EEF3F8}
+\pagestyle{empty}\setlength{\parindent}{0pt}
+\newlength{\leftw}\setlength{\leftw}{0.33\textwidth}
+\newlength{\rightw}\setlength{\rightw}{0.63\textwidth}
+\newcommand{\sect}[1]{\par\vspace{5pt}{\color{acc}\bfseries\large #1}\par\vspace{1pt}{\color{acc2}\rule{\linewidth}{0.7pt}}\par\vspace{2pt}}
+\newcommand{\role}[3]{\par\vspace{3pt}{\bfseries #1}\hfill{\small #3}\par{\small\itshape #2}\par\vspace{1pt}}
+\newcommand{\eitem}[2]{{\bfseries\small #1}\par{\footnotesize #2}\par\vspace{3pt}}
+\setlist[itemize]{leftmargin=10pt,itemsep=1.2pt,topsep=1pt,parsep=0pt,label={\color{acc}\textbullet}}
+\AddToShipoutPictureBG{\begin{tikzpicture}[remember picture,overlay]
+ \fill[acc] (current page.north west) rectangle ([yshift=-0.35cm]current page.north east);
+ \fill[acc] (current page.south west) rectangle ([yshift=0.2cm]current page.south east);
+ \fill[panel] ([xshift=1.1cm,yshift=-4.35cm]current page.north west) rectangle ([xshift=1.1cm+0.33\textwidth+4pt,yshift=0.9cm]current page.south west);
+\end{tikzpicture}}
+\begin{document}\small
+\begin{minipage}[t]{0.8\textwidth}\vspace{0pt}
+{\color{acc}\fontsize{23}{26}\selectfont\bfseries Arunabha Majumder}\par\vspace{3pt}
+{\large\bfseries Mechatronics Engineer}\par\vspace{4pt}
+Aalborg, Denmark (open to relocation) \,|\, +45 71 62 24 00\par
+somrkmv1997@gmail.com \,|\, 97arunabhasit027@gmail.com\par
+Portfolio: \href{https://arunabha22.github.io/arunabha-majumder/}{\color{acc2}\underline{arunabha22.github.io/arunabha-majumder}}\par
+LinkedIn: linkedin.com/in/arunabha-majumder-681264107
+\end{minipage}\hfill
+\begin{minipage}[t]{2.5cm}\vspace{0pt}\includegraphics[width=2.5cm,height=3.1cm,keepaspectratio]{photo.jpg}\end{minipage}
+\par\vspace{4pt}{\color{acc}\rule{\textwidth}{1.4pt}}\par\vspace{4pt}
+\begin{minipage}[t]{\leftw}\vspace{0pt}
+\sect{Education}
+\eitem{PhD, Mechatronics and Robotics}{Aalborg University \textbar{} 2023 - present\\Thesis almost finished, preparing to submit}
+\eitem{MTech, Mechatronics}{AcSIR - CSIR-CMERI, India\\2020 - 2022}
+\eitem{BTech, Mechanical Engineering}{Siddaganga Institute of Technology (VTU), India\\2015 - 2019}
+\eitem{Senior Diploma in Fine Arts (Painting)}{Bangiya Sangeet Parishad\\2008, First Division with Distinction}
+\sect{Study Abroad}
+\eitem{National University of Singapore}{Guest researcher, Sep - Nov 2025}
+\sect{Skills}
+{\footnotesize
+\textbf{Test and measurement:} test setup design, FSRs, load cells, torque sensors, encoders, pressure readings, Qualisys, EMG, multimeter and oscilloscope (basic)\par\vspace{2pt}
+\textbf{Control and software:} LabVIEW, MATLAB/Simulink, Arduino (C/C++, basic), Python (basic)\par\vspace{2pt}
+\textbf{Mechanical:} SolidWorks (CSWA), drawings, BOMs, 3D printing, CNC-machined parts, lathe, welding\par\vspace{2pt}
+\textbf{Electrical and pneumatic:} basic wiring and soldering, Maxon ESCON motor drivers, pneumatic muscles and pressure valves\par\vspace{2pt}
+\textbf{Art and design:} hand sketching, painting, Adobe Illustrator, Photoshop, Procreate\par}
+\sect{Achievements}
+{\footnotesize Best Paper Award, IFToMM ISRM 2026\\Best Major Project Award, 2019\\TATA Technologies Prayatna grant\\GATE qualified\par}
+\sect{Languages}
+{\footnotesize English (C1, IELTS 7.0), Bengali (native), Hindi\par}
+\sect{References}
+{\footnotesize\textbf{Prof. Shaoping Bai}\\Aalborg University, sbh@mp.aau.dk\par\vspace{2pt}
+\textbf{Assoc. Prof. Lars Rosgaard Jensen}\\Head of Section and Head of Labs, AAU\par\vspace{2pt}
+\textbf{Assoc. Prof. Anderson de Souza Castelo Oliveira}\\Materials and Production, AAU\par}
+\end{minipage}\hfill
+\begin{minipage}[t]{\rightw}\vspace{0pt}
+\sect{Profile}
+Mechatronics engineer who builds, tests and fixes real systems: sensors, motors, pneumatics and data acquisition. I like finding why a system behaves differently from the model, checking one thing at a time, and making it reliable. I learn new control tools quickly.
+\sect{Core Engineering Competencies}
+\begin{itemize}
+\item Structured troubleshooting of sensor, motor and pneumatic systems on test setups
+\item Data acquisition and control: LabVIEW, Arduino, Qualisys, MATLAB/Simulink
+\item Reading and making drawings and BOMs in SolidWorks (CSWA)
+\item Test documentation and data analysis, including statistical analysis
+\item Root cause thinking: reproduce the problem, change one thing, retest
+\end{itemize}
+\sect{Experience}
+\role{PhD Fellow, R\&D Engineering}{Aalborg University, Denmark}{2023 - 2026}
+\begin{itemize}
+\item Designed test setups for the spring mechanism and the exoskeleton, a bench setup with a torque sensor for tests with participants, and a test setup for the FSRs, load cell and torque sensors.
+\item Integrated the motor (Maxon ESCON driver), encoder and force sensors; built an Arduino-based trigger that syncs the device data with Qualisys and EMG recordings.
+\item Collected motion capture and EMG data, analysed it in MATLAB including statistical analysis, and matched my stiffness model to the test data.
+\item Designed a hybrid shoulder exoskeleton in SolidWorks with a spring mechanism working in parallel with a 6 Nm motor, optimised with a genetic algorithm; made drawings and BOM and worked with an external manufacturer on CNC-machined aluminium parts. It uses over 25\% less motor energy.
+\item Designed and modelled a novel 5-bar planar parallel robot with variable stiffness mechanisms; estimated its stiffness with less than 10\% error and quantified human arm impedance.
+\end{itemize}
+\role{MTech Project, Soft Exosuit}{CSIR-CMERI, India}{2020 - 2022}
+\begin{itemize}
+\item Helped fabricate silicone pneumatic muscles in a team of 4 and worked hands-on with pressure valves; pressure readings and control ran through LabVIEW. Designed the outer PID loop, with integral anti-windup and error nonlinearisation, of a neural network-based gain-scheduled controller in MATLAB/Simulink and implemented it in LabVIEW (0.3 - 0.78\% error).
+\end{itemize}
+\role{Bachelor's Projects}{Siddaganga Institute of Technology (VTU), India}{2017 - 2019}
+\begin{itemize}
+\item Capstone: upper-limb rehabilitation exoskeleton and exo glove for a paralysed arm with servo motors and Arduino control (CAD, wiring and connectors, assembly, testing; Best Major Project Award). Side projects: Efficycle trike and Go-Kart.
+\end{itemize}
+\sect{Publications}
+\begin{itemize}
+\item Hybrid actuated shoulder exoskeleton, IFToMM ISRM 2026 (Best Paper); neural network-based control of a pneumatic muscle, IEEE CONECCT 2022.
+\end{itemize}
+\end{minipage}
+\end{document}
