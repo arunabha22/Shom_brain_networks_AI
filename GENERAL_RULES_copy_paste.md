@@ -347,3 +347,4 @@ Cover letter:
   questions. Do not claim he reviewed colleagues' test data unless he confirms.
 - Letters in chat (his order, 2026-12-07): ALWAYS type the full cover letter text in the chat as well (he copies it),
   not only as a PDF.
+- LaTeX (his order, 2026-12-10, Danfoss Nordborg lab role): he asked for "latex code for everything", so that job got .tex sources (CV + cover letter, same two-column design, compiled with pdflatex, photo.jpg next to them). Offer .tex sources for new CVs/letters when he wants them.
