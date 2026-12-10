@@ -99,7 +99,7 @@
 - Cover letters: do not write "willing to learn German" (CV Languages line only).
 - Willing to relocate to the Netherlands (will apply for a Dutch permit); no Dutch.
 - Built small hexapods in 2017; Bachelor's project used servo motors; Master's: pneumatic muscles and pressure valves.
-- NUS study abroad (Sep to end of Nov 2025) was independent research during my PhD.
+- NUS study abroad (Sep to end of Nov 2025) was as a guest researcher during my PhD (his correction 2026-12-10, replaces "independent research").
 - Exoskeleton energy numbers (his words, 2026-11-17): about 20% motor energy saving WITH a human wearing it (with load);
   40-50% WITHOUT a human, with a different spring. Keep ">25%" in CVs and letters (his decision, 2026-11-17): some
   participants saved over 25%, and with the different spring it was 25%. If asked in an interview, explain the range:
@@ -326,8 +326,9 @@ Cover letter:
 - Lab instruments (his words, 2026-12-05): he has used a multimeter and an oscilloscope for testing in his lab, but
   only at a basic level. Write "multimeter and oscilloscope (basic)". Relocation (his words, 2026-12-05): he will move
   anywhere for a job (e.g. Zurich).
-- Thesis status (his words, 2026-12-05): his PhD thesis WRITING IS FINISHED; he is only waiting for/looking for a date
-  to submit it. Use this wording in letters: "my thesis writing is finished and I am only waiting for a submission
+- Thesis status CORRECTED 2026-12-10 (his words): "almost finished, preparing to submit". Use that wording now; it replaces the 2026-12-05 line below.
+- Thesis status (his words, 2026-12-05, superseded by 2026-12-10): his PhD thesis WRITING IS FINISHED; he is only waiting for/looking for a date
+  to submit it. (Superseded 2026-12-10, do not use.) Old letter wording: "my thesis writing is finished and I am only waiting for a submission
   date". (Replaces "finishing my thesis" in new letters.) Idea he offers: he can help bring exoskeleton technology into
   a company's manufacturing in future (e.g. to support workers in assembly), offered as help, not as a built product.
 - GOOGLE SCHOLAR (his info, 2026-12-05; FOR REFERENCE ONLY): profile https://scholar.google.com/citations?user=l5Be-YgAAAAJ
@@ -348,3 +349,4 @@ Cover letter:
 - Letters in chat (his order, 2026-12-07): ALWAYS type the full cover letter text in the chat as well (he copies it),
   not only as a PDF.
 - LaTeX (his order, 2026-12-10, Danfoss Nordborg lab role): he asked for "latex code for everything", so that job got .tex sources (CV + cover letter, same two-column design, compiled with pdflatex, photo.jpg next to them). Offer .tex sources for new CVs/letters when he wants them.
+- No plant, factory or production-line experience (his words, 2026-12-10). Do not claim any. Also no PLC, Siemens/Fanuc robot programming, vision systems or 8D.

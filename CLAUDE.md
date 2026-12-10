@@ -105,7 +105,7 @@
   short CVs (Education or letters only).
 - Study abroad stay at the National University of Singapore (NUS) during the PhD, Sep-Nov 2025 (3 months).
   Mention only as one line under Education; no project or results to claim; never invent work done there.
-  His words (2026-11): it was INDEPENDENT RESEARCH, from September to the end of November 2025.
+  His words (2026-11): it was INDEPENDENT RESEARCH, from September to the end of November 2025. CORRECTED 2026-12-10: he is a GUEST RESEARCHER there (use "guest researcher" in CVs; replaces "independent research").
 - References (PERMANENT RULE): every CV/resume gets a References section with these two referees (he has their
   recommendation letters):
   1. Shaoping Bai, PhD, Professor, Department of Materials and Production, Aalborg University, sbh@mp.aau.dk
@@ -380,8 +380,9 @@ Cover letter:
 - Lab instruments (his words, 2026-12-05): he has used a multimeter and an oscilloscope for testing in his lab, but
   only at a basic level. Write "multimeter and oscilloscope (basic)". Relocation (his words, 2026-12-05): he will move
   anywhere for a job (e.g. Zurich).
-- Thesis status (his words, 2026-12-05): his PhD thesis WRITING IS FINISHED; he is only waiting for/looking for a date
-  to submit it. Use this wording in letters: "my thesis writing is finished and I am only waiting for a submission
+- Thesis status CORRECTED 2026-12-10 (his words): "almost finished, preparing to submit". Use that wording now; it replaces the 2026-12-05 line below.
+- Thesis status (his words, 2026-12-05, superseded by 2026-12-10): his PhD thesis WRITING IS FINISHED; he is only waiting for/looking for a date
+  to submit it. (Superseded 2026-12-10, do not use.) Old letter wording: "my thesis writing is finished and I am only waiting for a submission
   date". (Replaces "finishing my thesis" in new letters.) Idea he offers: he can help bring exoskeleton technology into
   a company's manufacturing in future (e.g. to support workers in assembly), offered as help, not as a built product.
 - GOOGLE SCHOLAR (his info, 2026-12-05; FOR REFERENCE ONLY): profile https://scholar.google.com/citations?user=l5Be-YgAAAAJ
@@ -402,3 +403,4 @@ Cover letter:
 - Letters in chat (his order, 2026-12-07): ALWAYS type the full cover letter text in the chat as well (he copies it),
   not only as a PDF.
 - LaTeX (his order, 2026-12-10, Danfoss Nordborg lab role): he asked for "latex code for everything", so that job got .tex sources (CV + cover letter, same two-column design, compiled with pdflatex, photo.jpg next to them). Offer .tex sources for new CVs/letters when he wants them.
+- No plant, factory or production-line experience (his words, 2026-12-10). Do not claim any. Also no PLC, Siemens/Fanuc robot programming, vision systems or 8D.
